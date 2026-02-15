@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Workshops Home";
+}
+
+<div class="text-center">
+    <h1>Welcome to our Workshops</h1>
+    <p>Join us for exciting sessions on .NET technologies.</p>
+
+    <hr />
+
+    <a asp-controller="Workshops" asp-action="RsvpForm" class="btn btn-primary btn-lg">
+        Register Now (RSVP)
+    </a>
+
+    <a asp-controller="Workshops" asp-action="Registrations" class="btn btn-secondary btn-lg">
+        View All Registrations
+    </a>
+</div>

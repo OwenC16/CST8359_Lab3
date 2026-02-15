@@ -1,0 +1,26 @@
+﻿@model Lab3.Models.Rsvp
+@{
+    ViewData["Title"] = "Confirmation";
+}
+
+<div class="alert alert-success">
+    <h4>@ViewData["Message"]</h4>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        Registration Details
+    </div>
+    <div class="card-body">
+        <p><strong>Workshop:</strong> @Model.WorkshopTitle</p>
+        <p><strong>Name:</strong> @Model.FullName</p>
+        <p>
+            <strong>Accommodation Required:</strong>
+            @(Model.NeedsAccommodation ? "Yes" : "No")
+        </p>
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Registrations" class="btn btn-link">See who else is coming</a>
+</div>

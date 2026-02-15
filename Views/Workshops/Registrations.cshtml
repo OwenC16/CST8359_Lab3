@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Lab3.Models.Rsvp>
+@{
+    ViewData["Title"] = "All Registrations";
+}
+
+<h2>Current Registrations</h2>
+
+<table class="table table-striped table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Workshop</th>
+            <th>Needs Accommodation</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var rsvp in Model)
+        {
+            <tr>
+                <td>@rsvp.FullName</td>
+                <td>@rsvp.WorkshopTitle</td>
+                <td>@(rsvp.NeedsAccommodation ? "Yes" : "No")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Back to Workshop Home</a>
